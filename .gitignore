@@ -11,3 +11,6 @@ desktop.ini
 
 # Images placeholder README (not needed in repo)
 images/README.md
+
+/.quarto/
+**/*.quarto_ipynb
