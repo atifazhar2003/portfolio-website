@@ -1,0 +1,149 @@
+---
+title: "Skills & Certifications"
+page-layout: full
+---
+
+```{=html}
+<!-- ================================================
+     PAGE HEADER
+     ================================================ -->
+<section class="page-header">
+  <div class="container page-header-inner">
+    <h1 class="page-header-title">Skills &amp; Certifications</h1>
+    <p class="page-header-subtitle">Technical competencies and professional credentials</p>
+  </div>
+</section>
+
+<!-- ================================================
+     MAIN CONTENT
+     ================================================ -->
+<div style="padding:4rem 0 5.5rem;">
+  <div class="container">
+    <div class="row g-5">
+
+      <!-- ── Left: Skill Groups ───────────────────── -->
+      <div class="col-lg-7">
+        <span class="section-eyebrow">Competencies</span>
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="section-divider"></div>
+
+        <!-- Marketing Analytics -->
+        <div class="skill-group">
+          <p class="skill-group-title">Marketing Analytics</p>
+          <span class="skill-tag">Marketing Analytics &amp; GA4 Reporting</span>
+          <span class="skill-tag">KPI Interpretation</span>
+          <span class="skill-tag">Social Media Analysis</span>
+          <span class="skill-tag">Marketing Research</span>
+          <span class="skill-tag">B2B Market Analysis</span>
+          <span class="skill-tag">Performance Measurement</span>
+        </div>
+
+        <!-- Digital Marketing -->
+        <div class="skill-group">
+          <p class="skill-group-title">Digital Marketing</p>
+          <span class="skill-tag">Digital Marketing Concepts</span>
+          <span class="skill-tag">SEO Fundamentals</span>
+          <span class="skill-tag">Keyword Research</span>
+          <span class="skill-tag">Content Strategy</span>
+          <span class="skill-tag">E-Commerce Marketing</span>
+          <span class="skill-tag">Campaign Analysis</span>
+        </div>
+
+        <!-- Data & Analysis -->
+        <div class="skill-group">
+          <p class="skill-group-title">Data &amp; Analysis</p>
+          <span class="skill-tag">Excel Data Analysis</span>
+          <span class="skill-tag">Business Analysis</span>
+          <span class="skill-tag">SWOT Analysis</span>
+          <span class="skill-tag">Data Interpretation</span>
+          <span class="skill-tag">KPI Dashboards</span>
+          <span class="skill-tag">Operational Analysis</span>
+        </div>
+
+        <!-- Business & Strategy -->
+        <div class="skill-group">
+          <p class="skill-group-title">Business &amp; Strategy</p>
+          <span class="skill-tag">Strategic Problem Solving</span>
+          <span class="skill-tag">Business Strategy</span>
+          <span class="skill-tag">Small Business Management</span>
+          <span class="skill-tag">Cross-Functional Collaboration</span>
+          <span class="skill-tag">Process Improvement</span>
+        </div>
+
+        <!-- Tools & Platforms -->
+        <div class="skill-group" style="margin-bottom:0;">
+          <p class="skill-group-title">Tools &amp; Platforms</p>
+          <span class="skill-tag">Google Analytics 4 (GA4)</span>
+          <span class="skill-tag">Microsoft Excel</span>
+          <span class="skill-tag">Microsoft Office Suite</span>
+          <span class="skill-tag">Google Skillshop</span>
+          <span class="skill-tag">Riipen</span>
+        </div>
+      </div>
+
+      <!-- ── Right: Certifications + Feature ─────── -->
+      <div class="col-lg-5">
+
+        <!-- Certifications -->
+        <div style="margin-bottom:2.5rem;">
+          <span class="section-eyebrow">Credentials</span>
+          <h2 class="section-title">Certifications</h2>
+          <div class="section-divider"></div>
+
+          <div class="cert-card" style="margin-bottom:1rem;">
+            <div class="cert-icon cert-icon-google">
+              <i class="bi bi-google"></i>
+            </div>
+            <div>
+              <p class="cert-title">Google Analytics 4 Certification</p>
+              <p class="cert-issuer">Issued by Google Skillshop &middot; Google</p>
+            </div>
+          </div>
+
+          <div class="cert-card" style="margin-bottom:1rem;">
+            <div class="cert-icon cert-icon-dmi">
+              <i class="bi bi-award-fill"></i>
+            </div>
+            <div>
+              <p class="cert-title">Certified Digital Marketing Associate</p>
+              <p class="cert-issuer">Issued by Digital Marketing Institute (DMI)</p>
+            </div>
+          </div>
+
+          <div class="cert-card">
+            <div class="cert-icon cert-icon-riipen">
+              <i class="bi bi-patch-check-fill"></i>
+            </div>
+            <div>
+              <p class="cert-title">Project Participant Certification</p>
+              <p class="cert-issuer">Issued by Riipen &middot; Live Case Project</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Highlight Cards -->
+        <div class="card-custom" style="margin-bottom:1rem;padding:1.5rem;">
+          <div style="display:flex;align-items:center;gap:0.75rem;margin-bottom:0.75rem;">
+            <div class="card-icon" style="width:36px;height:36px;border-radius:8px;margin:0;font-size:0.95rem;">
+              <i class="bi bi-graph-up-arrow"></i>
+            </div>
+            <h4 style="font-size:0.93rem;font-weight:700;color:var(--primary);margin:0;">Analytics Expertise</h4>
+          </div>
+          <p style="font-size:0.87rem;color:var(--text-muted);margin:0;line-height:1.75;">Hands-on experience with GA4 for website performance monitoring, including event tracking, goal setup, and traffic source attribution analysis.</p>
+        </div>
+
+        <div class="card-custom" style="padding:1.5rem;">
+          <div style="display:flex;align-items:center;gap:0.75rem;margin-bottom:0.75rem;">
+            <div class="card-icon" style="width:36px;height:36px;border-radius:8px;margin:0;font-size:0.95rem;">
+              <i class="bi bi-search"></i>
+            </div>
+            <h4 style="font-size:0.93rem;font-weight:700;color:var(--primary);margin:0;">SEO &amp; Digital Strategy</h4>
+          </div>
+          <p style="font-size:0.87rem;color:var(--text-muted);margin:0;line-height:1.75;">Applied SEO fundamentals and keyword research in B2B consulting contexts to identify organic growth opportunities and improve competitive digital positioning.</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+```

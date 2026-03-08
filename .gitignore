@@ -1,0 +1,13 @@
+# Quarto build output (published separately via gh-pages branch)
+_site/
+
+# Quarto internal cache
+.quarto/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Images placeholder README (not needed in repo)
+images/README.md

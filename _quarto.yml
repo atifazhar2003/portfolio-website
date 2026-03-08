@@ -1,0 +1,43 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Mohammed Atif"
+
+  navbar:
+    background: "#1b2d4f"
+    foreground: "light"
+    left:
+      - href: index.qmd
+        text: "Home"
+      - href: about.qmd
+        text: "About"
+      - href: resume.qmd
+        text: "Resume"
+      - href: projects.qmd
+        text: "Projects"
+      - href: skills.qmd
+        text: "Skills & Certifications"
+      - href: contact.qmd
+        text: "Contact"
+
+  page-footer:
+    left: "Built with [Quarto](https://quarto.org)"
+    center: "© 2025 Mohammed Atif &nbsp;·&nbsp; MBA Candidate, University Canada West"
+    background: "#1b2d4f"
+    foreground: "light"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    link-external-newwindow: true
+    smooth-scroll: true
+    include-in-header:
+      - text: |
+          <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+          <link rel="preconnect" href="https://fonts.googleapis.com">
+          <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+          <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">

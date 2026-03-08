@@ -1,0 +1,171 @@
+---
+title: "Resume"
+page-layout: full
+---
+
+```{=html}
+<!-- ================================================
+     PAGE HEADER
+     ================================================ -->
+<section class="page-header">
+  <div class="container page-header-inner">
+    <h1 class="page-header-title">Resume</h1>
+    <p class="page-header-subtitle">Education, experience, and professional development</p>
+  </div>
+</section>
+
+<!-- ================================================
+     RESUME CONTENT
+     ================================================ -->
+<div class="resume-page-content">
+  <div class="container" style="max-width:860px;">
+
+    <!-- Download Bar -->
+    <div class="download-bar">
+      <p class="download-bar-text">
+        <i class="bi bi-file-earmark-pdf-fill" style="color:#e53e3e;margin-right:0.45rem;"></i>
+        Prefer a PDF copy? Download the full resume to share or save.
+      </p>
+      <a href="Mohammed Atif Marketing Resume.pdf" download class="btn-primary-custom">
+        <i class="bi bi-download"></i>&nbsp;Download PDF
+      </a>
+    </div>
+
+    <!-- ── Profile Summary ───────────────────────── -->
+    <div class="resume-section">
+      <p class="resume-section-title">Profile</p>
+      <div class="info-box">
+        Analytical and detail-oriented Marketing &amp; Analytics professional with a BBA, an MBA in progress,
+        and certifications in Google Analytics 4 and Digital Marketing. Brings 3+ years of diverse professional
+        experience across finance, customer service, and Canadian production environments, complemented by B2B
+        marketing analysis and business strategy projects. Known for strong business analysis, data interpretation,
+        and the ability to translate operational insights into performance-focused marketing support.
+      </div>
+    </div>
+
+    <!-- ── Education ─────────────────────────────── -->
+    <div class="resume-section">
+      <p class="resume-section-title">Education</p>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-header">
+            <h4 class="timeline-title">Master of Business Administration (MBA)</h4>
+            <span class="timeline-date">09/2024 – 04/2026</span>
+          </div>
+          <p class="timeline-org">University Canada West &middot; Vancouver, Canada</p>
+          <p class="timeline-sub">Relevant Coursework: Business Analytics, Marketing Strategy, Small Business Management</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-header">
+            <h4 class="timeline-title">Bachelor of Business Administration (BBA)</h4>
+            <span class="timeline-date">2021 – 2024</span>
+          </div>
+          <p class="timeline-org">Dr. Ambedkar College &middot; India</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Professional Experience ───────────────── -->
+    <div class="resume-section">
+      <p class="resume-section-title">Professional Experience</p>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <div class="timeline-header">
+            <h4 class="timeline-title">Production Associate</h4>
+            <span class="timeline-date">01/2025 – Present</span>
+          </div>
+          <p class="timeline-org">Santevia Water Systems Inc. &middot; Delta, BC</p>
+          <ul class="timeline-list">
+            <li>Maintain structured production workflows and quality inspection processes, strengthening attention to detail and data accuracy within a fast-paced manufacturing environment.</li>
+            <li>Collaborate with cross-functional teams to meet operational targets, supporting coordinated execution and clear communication across departments.</li>
+            <li>Identify workflow inefficiencies and contribute to process improvements that enhance overall operational efficiency.</li>
+            <li>Follow standardized procedural practices, reinforcing analytical thinking and process-driven problem solving.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Key Accomplishments ────────────────────── -->
+    <div class="resume-section">
+      <p class="resume-section-title">Key Accomplishments</p>
+
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <ul class="timeline-list">
+            <li>Conducted a 15-page independent business analysis within a team-based B2B tourism consulting project, focusing on SWOT analysis, social media presence evaluation, and e-commerce functionality improvements.</li>
+            <li>Identified operational inefficiencies and weak digital visibility through structured analysis, contributing data-driven recommendations to strengthen marketing direction.</li>
+            <li>Proposed implementation of Google Analytics (GA4) to support website traffic monitoring and performance measurement for the client organisation.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Certifications ─────────────────────────── -->
+    <div class="resume-section">
+      <p class="resume-section-title">Certifications &amp; Professional Development</p>
+      <div class="row g-3">
+        <div class="col-md-4">
+          <div class="cert-card">
+            <div class="cert-icon cert-icon-google">
+              <i class="bi bi-google"></i>
+            </div>
+            <div>
+              <p class="cert-title">Google Analytics 4 Certification</p>
+              <p class="cert-issuer">Google Skillshop</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="cert-card">
+            <div class="cert-icon cert-icon-dmi">
+              <i class="bi bi-award-fill"></i>
+            </div>
+            <div>
+              <p class="cert-title">Certified Digital Marketing Associate</p>
+              <p class="cert-issuer">Digital Marketing Institute</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="cert-card">
+            <div class="cert-icon cert-icon-riipen">
+              <i class="bi bi-patch-check-fill"></i>
+            </div>
+            <div>
+              <p class="cert-title">Project Participant Certification</p>
+              <p class="cert-issuer">Riipen</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── Core Skills ────────────────────────────── -->
+    <div class="resume-section" style="margin-bottom:0;">
+      <p class="resume-section-title">Core Skills &amp; Competencies</p>
+      <div>
+        <span class="skill-tag">Marketing Analytics &amp; GA4 Reporting</span>
+        <span class="skill-tag">Social Media Analysis</span>
+        <span class="skill-tag">SEO Fundamentals &amp; Keyword Research</span>
+        <span class="skill-tag">Digital Marketing Concepts</span>
+        <span class="skill-tag">Marketing Research &amp; Business Analysis</span>
+        <span class="skill-tag">Excel Data Analysis</span>
+        <span class="skill-tag">KPI Interpretation</span>
+        <span class="skill-tag">B2B Market Analysis</span>
+        <span class="skill-tag">Strategic Problem Solving</span>
+        <span class="skill-tag">Cross-Functional Collaboration</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+```

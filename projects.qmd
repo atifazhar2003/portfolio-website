@@ -1,0 +1,193 @@
+---
+title: "Projects"
+page-layout: full
+---
+
+```{=html}
+<!-- ================================================
+     PAGE HEADER
+     ================================================ -->
+<section class="page-header">
+  <div class="container page-header-inner">
+    <h1 class="page-header-title">Projects</h1>
+    <p class="page-header-subtitle">Real-world consulting and analytical case studies</p>
+  </div>
+</section>
+
+<!-- ================================================
+     PROJECTS CONTENT
+     ================================================ -->
+<div style="padding:4rem 0 5.5rem;">
+  <div class="container">
+
+    <!-- ── Featured Project Header ──────────────── -->
+    <div style="margin-bottom:2rem;">
+      <span class="section-eyebrow">Featured Project</span>
+      <h2 class="section-title">B2B Tourism Consulting</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <!-- ── Case Study Layout ─────────────────────── -->
+    <div class="row g-4 align-items-start" style="margin-bottom:5rem;">
+
+      <!-- Main Case Study Card -->
+      <div class="col-lg-8">
+        <div class="project-card" style="height:auto;">
+          <div class="project-card-header">
+            <div class="project-badge">
+              <i class="bi bi-briefcase-fill" style="margin-right:5px;"></i>Live Consulting Case &middot; 2024
+            </div>
+            <h2 class="project-card-title" style="font-size:1.35rem;">Tourism Industry Digital Marketing Analysis</h2>
+            <p class="project-card-org">Riipen Platform &middot; University Canada West &middot; Team Project</p>
+          </div>
+          <div class="project-card-body">
+
+            <p class="project-section-label">Problem Statement</p>
+            <p class="project-section-text">
+              The client, a B2B tourism company, lacked meaningful digital visibility and had no structured
+              analytics infrastructure to monitor website performance. Their social media presence was
+              underdeveloped, their e-commerce functionality had identifiable gaps, and they had no clear
+              framework for tracking which marketing efforts were generating results or ROI.
+            </p>
+
+            <p class="project-section-label">Scope of Analysis</p>
+            <p class="project-section-text">
+              As the lead analyst contributing a 15-page independent business analysis within the team project,
+              I focused on three primary areas: a structured SWOT analysis of the company's market position,
+              an evaluation of their social media presence and engagement metrics, and a functional assessment
+              of their e-commerce platform identifying UX and conversion gaps.
+            </p>
+
+            <p class="project-section-label">Key Findings</p>
+            <p class="project-section-text">
+              The analysis surfaced several critical gaps: the company was relying on vanity metrics
+              rather than KPI-driven insights; they had no conversion tracking or goal monitoring in place;
+              and they were missing organic reach opportunities due to inconsistent content publishing and
+              poor keyword alignment. The e-commerce checkout flow had friction points that were reducing
+              conversion rates.
+            </p>
+
+            <p class="project-section-label">Strategic Recommendations</p>
+            <p class="project-section-text">
+              Delivered a set of actionable, prioritised recommendations including: immediate implementation
+              of Google Analytics 4 (GA4) with goal tracking and UTM parameter setup for attribution clarity;
+              a revised social media content calendar aligned to buyer journey stages; keyword-optimised
+              on-page SEO improvements targeting high-intent B2B search terms; and UX fixes to the
+              e-commerce checkout flow to reduce abandonment. Each recommendation included rationale
+              tied directly to measurable business impact.
+            </p>
+
+            <p class="project-section-label">Outcome</p>
+            <p class="project-section-text">
+              Delivered a comprehensive, evidence-based strategic roadmap backed by SWOT analysis and
+              structured digital auditing. The project demonstrated the ability to work independently
+              within a team framework, synthesise diverse data sources, and communicate complex insights
+              in a clear, professional business report format.
+            </p>
+
+            <div style="margin-top:0.75rem;">
+              <span class="tag tag-accent">SWOT Analysis</span>
+              <span class="tag tag-accent">Google Analytics 4</span>
+              <span class="tag tag-accent">B2B Marketing</span>
+              <span class="tag tag-accent">SEO Audit</span>
+              <span class="tag tag-accent">E-Commerce UX</span>
+              <span class="tag tag-accent">Social Media Analysis</span>
+              <span class="tag tag-accent">KPI Framework</span>
+              <span class="tag tag-accent">Content Strategy</span>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Sidebar: Details + Tools -->
+      <div class="col-lg-4">
+
+        <div class="card-custom" style="margin-bottom:1.25rem;">
+          <p style="font-size:0.7rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--text-light);margin-bottom:1.25rem;">Project Details</p>
+          <div style="display:flex;flex-direction:column;gap:1rem;">
+            <div>
+              <p style="font-size:0.7rem;font-weight:600;color:var(--text-light);text-transform:uppercase;letter-spacing:0.09em;margin-bottom:0.2rem;">Type</p>
+              <p style="font-size:0.9rem;color:var(--text);font-weight:500;margin:0;">B2B Consulting Case Study</p>
+            </div>
+            <div>
+              <p style="font-size:0.7rem;font-weight:600;color:var(--text-light);text-transform:uppercase;letter-spacing:0.09em;margin-bottom:0.2rem;">Platform</p>
+              <p style="font-size:0.9rem;color:var(--text);font-weight:500;margin:0;">Riipen Live Case</p>
+            </div>
+            <div>
+              <p style="font-size:0.7rem;font-weight:600;color:var(--text-light);text-transform:uppercase;letter-spacing:0.09em;margin-bottom:0.2rem;">Year</p>
+              <p style="font-size:0.9rem;color:var(--text);font-weight:500;margin:0;">2024</p>
+            </div>
+            <div>
+              <p style="font-size:0.7rem;font-weight:600;color:var(--text-light);text-transform:uppercase;letter-spacing:0.09em;margin-bottom:0.2rem;">Deliverable</p>
+              <p style="font-size:0.9rem;color:var(--text);font-weight:500;margin:0;">15-page Business Analysis Report</p>
+            </div>
+            <div>
+              <p style="font-size:0.7rem;font-weight:600;color:var(--text-light);text-transform:uppercase;letter-spacing:0.09em;margin-bottom:0.2rem;">Role</p>
+              <p style="font-size:0.9rem;color:var(--text);font-weight:500;margin:0;">Lead Analyst (Independent Contribution)</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card-custom">
+          <p style="font-size:0.7rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--text-light);margin-bottom:1.25rem;">Tools &amp; Methods</p>
+          <div>
+            <span class="skill-tag" style="font-size:0.8rem;padding:0.3rem 0.85rem;">SWOT Framework</span>
+            <span class="skill-tag" style="font-size:0.8rem;padding:0.3rem 0.85rem;">GA4</span>
+            <span class="skill-tag" style="font-size:0.8rem;padding:0.3rem 0.85rem;">SEO Analysis</span>
+            <span class="skill-tag" style="font-size:0.8rem;padding:0.3rem 0.85rem;">Social Media Audit</span>
+            <span class="skill-tag" style="font-size:0.8rem;padding:0.3rem 0.85rem;">Excel</span>
+            <span class="skill-tag" style="font-size:0.8rem;padding:0.3rem 0.85rem;">Business Report Writing</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- ── Divider ────────────────────────────────── -->
+    <hr style="border:none;border-top:1px solid var(--border);margin:0 0 4rem;">
+
+    <!-- ── Upcoming Projects ─────────────────────── -->
+    <div style="margin-bottom:2rem;">
+      <span class="section-eyebrow">Coming Soon</span>
+      <h2 class="section-title">More Projects</h2>
+      <div class="section-divider"></div>
+      <p style="color:var(--text-muted);font-size:0.95rem;margin-bottom:2.5rem;">
+        Additional projects are in progress — check back soon.
+      </p>
+    </div>
+
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card-custom" style="border-style:dashed;opacity:0.72;">
+          <div class="card-icon" style="background:var(--bg-light);border:1px dashed var(--border);">
+            <i class="bi bi-bar-chart-fill" style="color:var(--accent);"></i>
+          </div>
+          <h3 class="card-title">Marketing Analytics Dashboard</h3>
+          <p class="card-text">An upcoming project exploring the design and interpretation of a GA4-based marketing analytics dashboard for a small business context, including KPI selection and data storytelling.</p>
+          <div style="margin-top:1rem;">
+            <span class="tag">GA4</span>
+            <span class="tag">Data Visualization</span>
+            <span class="tag">KPI Reporting</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card-custom" style="border-style:dashed;opacity:0.72;">
+          <div class="card-icon" style="background:var(--bg-light);border:1px dashed var(--border);">
+            <i class="bi bi-search" style="color:var(--accent);"></i>
+          </div>
+          <h3 class="card-title">SEO Competitive Analysis</h3>
+          <p class="card-text">A planned competitive SEO analysis examining keyword gaps and organic search positioning for a Canadian e-commerce brand, with actionable content recommendations.</p>
+          <div style="margin-top:1rem;">
+            <span class="tag">SEO</span>
+            <span class="tag">Keyword Research</span>
+            <span class="tag">Competitive Analysis</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+```

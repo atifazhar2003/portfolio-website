@@ -1,0 +1,96 @@
+---
+title: "Contact"
+page-layout: full
+---
+
+```{=html}
+<!-- ================================================
+     PAGE HEADER
+     ================================================ -->
+<section class="page-header">
+  <div class="container page-header-inner">
+    <h1 class="page-header-title">Get in Touch</h1>
+    <p class="page-header-subtitle">Open to opportunities, collaborations, and conversations</p>
+  </div>
+</section>
+
+<!-- ================================================
+     CONTACT CONTENT
+     ================================================ -->
+<div style="padding:4.5rem 0 5.5rem;">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-6 col-md-8">
+
+        <!-- Intro Text -->
+        <div class="text-center" style="margin-bottom:2.75rem;">
+          <p style="font-size:0.98rem;color:var(--text-muted);line-height:1.9;max-width:420px;margin:0 auto;">
+            I am actively seeking opportunities in marketing analytics, digital strategy, and
+            business development. Whether it's a job opportunity, a collaboration, or a
+            conversation about marketing and data — I'd love to hear from you.
+          </p>
+        </div>
+
+        <!-- Email -->
+        <a href="mailto:atifazhar2003@gmail.com" class="contact-item">
+          <div class="contact-icon">
+            <i class="bi bi-envelope-fill"></i>
+          </div>
+          <div>
+            <p class="contact-label">Email</p>
+            <p class="contact-value">atifazhar2003@gmail.com</p>
+          </div>
+          <i class="bi bi-arrow-right" style="margin-left:auto;color:var(--text-light);"></i>
+        </a>
+
+        <!-- Phone -->
+        <a href="tel:6726994860" class="contact-item">
+          <div class="contact-icon" style="background:linear-gradient(135deg,#059669,#10b981);">
+            <i class="bi bi-telephone-fill"></i>
+          </div>
+          <div>
+            <p class="contact-label">Phone</p>
+            <p class="contact-value">672-699-4860</p>
+          </div>
+          <i class="bi bi-arrow-right" style="margin-left:auto;color:var(--text-light);"></i>
+        </a>
+
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/in/mohammed-atif-azhar-818b0b231" target="_blank" class="contact-item">
+          <div class="contact-icon" style="background:linear-gradient(135deg,#0369a1,#0284c7);">
+            <i class="bi bi-linkedin"></i>
+          </div>
+          <div>
+            <p class="contact-label">LinkedIn</p>
+            <p class="contact-value">linkedin.com/in/mohammed-atif-azhar</p>
+          </div>
+          <i class="bi bi-box-arrow-up-right" style="margin-left:auto;color:var(--text-light);font-size:0.78rem;"></i>
+        </a>
+
+        <!-- Location -->
+        <div class="contact-item" style="cursor:default;">
+          <div class="contact-icon" style="background:linear-gradient(135deg,#7c3aed,#8b5cf6);">
+            <i class="bi bi-geo-alt-fill"></i>
+          </div>
+          <div>
+            <p class="contact-label">Location</p>
+            <p class="contact-value">Vancouver, BC, Canada</p>
+          </div>
+        </div>
+
+        <!-- LinkedIn CTA -->
+        <div style="text-align:center;margin-top:2.5rem;padding-top:2rem;border-top:1px solid var(--border);">
+          <p style="font-size:0.84rem;color:var(--text-light);margin-bottom:1.25rem;">
+            Prefer to connect professionally?
+          </p>
+          <a href="https://www.linkedin.com/in/mohammed-atif-azhar-818b0b231" target="_blank"
+             class="btn-primary-custom" style="justify-content:center;">
+            <i class="bi bi-linkedin"></i>&nbsp;View LinkedIn Profile
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+```

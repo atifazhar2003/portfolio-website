@@ -1,0 +1,179 @@
+---
+title: "Home"
+page-layout: full
+---
+
+```{=html}
+<!-- ================================================
+     HERO SECTION
+     ================================================ -->
+<section class="hero-section">
+  <div class="hero-content">
+    <p class="hero-eyebrow">MBA Candidate &middot; University Canada West &middot; Vancouver, BC</p>
+    <h1 class="hero-name">Mohammed Atif</h1>
+    <h2 class="hero-subtitle">Marketing Analytics &amp; Business Strategy</h2>
+    <div class="hero-divider"></div>
+    <p class="hero-description">
+      Bridging data and decisions. I leverage analytical thinking and digital marketing expertise
+      to build performance-driven strategies that create measurable business impact.
+    </p>
+    <div class="hero-buttons">
+      <a href="resume.html" class="btn-hero-primary">
+        <i class="bi bi-file-earmark-person-fill"></i>&nbsp;View Resume
+      </a>
+      <a href="contact.html" class="btn-hero-secondary">
+        Get in Touch
+      </a>
+      <a href="https://www.linkedin.com/in/mohammed-atif-azhar-818b0b231" class="btn-hero-outline" target="_blank">
+        <i class="bi bi-linkedin"></i>&nbsp;LinkedIn
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================
+     WHAT I DO
+     ================================================ -->
+<section class="section">
+  <div class="container">
+    <div class="text-center mb-5">
+      <span class="section-eyebrow">Expertise</span>
+      <h2 class="section-title">What I Bring to the Table</h2>
+      <div class="section-divider section-divider-center"></div>
+      <p class="section-lead">
+        A blend of analytical rigour, marketing knowledge, and strategic thinking
+        developed through academic study, live consulting, and hands-on experience.
+      </p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card-custom">
+          <div class="card-icon"><i class="bi bi-graph-up-arrow"></i></div>
+          <h3 class="card-title">Marketing Analytics</h3>
+          <p class="card-text">Proficient in GA4 reporting, KPI interpretation, and social media analytics to measure campaign performance and guide data-informed marketing decisions.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card-custom">
+          <div class="card-icon"><i class="bi bi-diagram-3-fill"></i></div>
+          <h3 class="card-title">Business Strategy</h3>
+          <p class="card-text">Skilled in B2B market analysis, SWOT frameworks, and strategic problem solving through MBA coursework in Business Analytics and Marketing Strategy.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card-custom">
+          <div class="card-icon"><i class="bi bi-globe2"></i></div>
+          <h3 class="card-title">Digital Marketing</h3>
+          <p class="card-text">Certified Digital Marketing Associate with expertise in SEO fundamentals, keyword research, and data-driven digital strategy for business growth.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================
+     STATS STRIP
+     ================================================ -->
+<section class="section section-light" style="padding:3.5rem 0;">
+  <div class="container">
+    <div class="row g-3 text-center">
+      <div class="col-6 col-md-3">
+        <div class="stat-item">
+          <div class="stat-number">3+</div>
+          <div class="stat-label">Years of Experience</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stat-item">
+          <div class="stat-number">3</div>
+          <div class="stat-label">Professional Certifications</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stat-item">
+          <div class="stat-number">2026</div>
+          <div class="stat-label">MBA Graduation</div>
+        </div>
+      </div>
+      <div class="col-6 col-md-3">
+        <div class="stat-item">
+          <div class="stat-number">GA4</div>
+          <div class="stat-label">Google Certified</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================
+     FEATURED PROJECT
+     ================================================ -->
+<section class="section">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-5">
+        <span class="section-eyebrow">Featured Work</span>
+        <h2 class="section-title">B2B Tourism Consulting Project</h2>
+        <div class="section-divider"></div>
+        <p style="color:var(--text-muted);font-size:0.97rem;line-height:1.85;margin-bottom:1.5rem;">
+          Conducted a 15-page independent business analysis within a team-based B2B tourism
+          consulting engagement via the Riipen platform. Delivered a SWOT analysis, digital
+          presence audit, and strategic recommendations — including GA4 implementation to
+          monitor website traffic and performance.
+        </p>
+        <div style="margin-bottom:1.5rem;">
+          <span class="tag tag-accent">SWOT Analysis</span>
+          <span class="tag tag-accent">Google Analytics 4</span>
+          <span class="tag tag-accent">B2B Marketing</span>
+          <span class="tag tag-accent">SEO Audit</span>
+          <span class="tag tag-accent">E-Commerce Strategy</span>
+        </div>
+        <a href="projects.html" class="btn-primary-custom">
+          View Full Case Study &nbsp;<i class="bi bi-arrow-right"></i>
+        </a>
+      </div>
+      <div class="col-lg-7">
+        <div class="project-card">
+          <div class="project-card-header">
+            <div class="project-badge">
+              <i class="bi bi-briefcase-fill" style="margin-right:5px;"></i>B2B Consulting &middot; 2024
+            </div>
+            <h3 class="project-card-title">Tourism Industry Marketing Analysis</h3>
+            <p class="project-card-org">Riipen Live Case &middot; University Canada West</p>
+          </div>
+          <div class="project-card-body">
+            <p class="project-section-label">Challenge</p>
+            <p class="project-section-text">Client lacked digital visibility, had no analytics infrastructure, and needed a clear strategic marketing direction for B2B growth.</p>
+            <p class="project-section-label">Analysis</p>
+            <p class="project-section-text">Performed SWOT analysis, evaluated social media presence, and identified e-commerce gaps affecting lead generation and engagement.</p>
+            <p class="project-section-label">Recommendations</p>
+            <p class="project-section-text">Proposed GA4 implementation, social media strategy overhaul, and e-commerce improvements to strengthen digital performance.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================
+     CTA SECTION
+     ================================================ -->
+<section class="cta-section">
+  <div class="container text-center">
+    <h2 style="color:#ffffff;font-size:2rem;font-weight:700;margin-bottom:0.85rem;letter-spacing:-0.02em;">
+      Open to New Opportunities
+    </h2>
+    <p style="color:rgba(255,255,255,0.6);font-size:1rem;max-width:460px;margin:0 auto 2.25rem;line-height:1.85;">
+      Actively seeking roles in marketing analytics, digital strategy, and business development.
+    </p>
+    <div class="d-flex gap-3 justify-content-center flex-wrap">
+      <a href="contact.html" class="btn-hero-primary">
+        <i class="bi bi-envelope-fill"></i>&nbsp;Get in Touch
+      </a>
+      <a href="resume.html" class="btn-hero-secondary">
+        <i class="bi bi-download"></i>&nbsp;Download Resume
+      </a>
+    </div>
+  </div>
+</section>
+```
